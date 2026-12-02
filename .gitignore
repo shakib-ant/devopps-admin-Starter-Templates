@@ -44,7 +44,6 @@ next-env.d.ts
 
 
 # Ignore config and lock files
-package-lock.json
 yarn.lock
 pnpm-lock.yaml
 bun.lockb
